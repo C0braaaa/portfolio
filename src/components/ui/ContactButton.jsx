@@ -1,7 +1,13 @@
-export function ContactButton({ className = "" }) {
+export function ContactButton() {
   return (
     <button
-      className={`px-8 py-3 sm:px-10 sm:py-3.5 md:px-12 md:py-4 text-xs sm:text-sm md:text-base text-white font-medium uppercase tracking-widest ${className}`}
+      className="px-8 py-3 sm:px-10 sm:py-3.5 md:px-12 md:py-4 text-xs sm:text-sm md:text-base text-white font-medium uppercase tracking-widest"
+      onClick={() => {
+        const contactSection = document.getElementById("contact");
+        if (contactSection) {
+          contactSection.scrollIntoView({ behavior: "smooth" });
+        }
+      }}
       style={{
         background:
           "linear-gradient(123deg, #18011F 7%, #B600A8 37%, #7621B0 72%, #BE4C00 100%)",
@@ -12,6 +18,7 @@ export function ContactButton({ className = "" }) {
         padding: "12px",
         borderRadius: "12px",
         cursor: "pointer",
+        marginTop: "40px",
       }}
     >
       Contact Me

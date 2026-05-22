@@ -3,6 +3,7 @@ import { MarqueeSection } from "./components/MarqueeSection";
 import { AboutSection } from "./components/AboutSection";
 import { SkillsSection } from "./components/SkillsSection";
 import { ProjectsSection } from "./components/ProjectsSection";
+import { FooterSection } from "./components/FooterSection";
 
 function App() {
   return (
@@ -12,6 +13,7 @@ function App() {
       <AboutSection />
       <SkillsSection />
       <ProjectsSection />
+      <FooterSection />
     </main>
   );
 }

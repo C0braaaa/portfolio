@@ -4,35 +4,33 @@ const images = [
   "https://res.cloudinary.com/dbx1xoswm/video/upload/v1779246177/reactjs_online-video-cutter.com_ixy15o.mp4",
   "https://res.cloudinary.com/dbx1xoswm/video/upload/v1779246541/html5_dmotyt.mp4",
   "https://res.cloudinary.com/dbx1xoswm/video/upload/v1779270172/v%C3%B9ng_%C4%91%E1%BA%A5t_linh_h%E1%BB%93n_online-video-cutter.com_p6kazq.mp4",
-  "https://motionsites.ai/assets/hero-transform-data-preview-Cx5OU29N.gif",
-  "https://motionsites.ai/assets/hero-vitara-preview-Cjz2QYyU.gif",
-  "https://motionsites.ai/assets/hero-terra-preview-BFjrCr7T.gif",
+  "https://res.cloudinary.com/dbx1xoswm/video/upload/v1779363070/nodejsv2_r1bfy9.mp4",
+  "https://res.cloudinary.com/dbx1xoswm/video/upload/v1779363723/mongov2_lry0pm.mp4",
+  "https://res.cloudinary.com/dbx1xoswm/video/upload/v1779444187/tailwind_css_oh0som.mp4",
   "https://motionsites.ai/assets/hero-skyelite-preview-DHaZIgUv.gif",
   "https://motionsites.ai/assets/hero-aethera-preview-DknSlcTa.gif",
   "https://motionsites.ai/assets/hero-designpro-preview-D8c5_een.gif",
   "https://motionsites.ai/assets/hero-stellar-ai-preview-D3HL6bw1.gif",
   "https://motionsites.ai/assets/hero-xportfolio-preview-D4A8maiC.gif",
-  "https://motionsites.ai/assets/hero-orbit-web3-preview-BXt4OttD.gif",
-  "https://motionsites.ai/assets/hero-nexora-preview-cx5HmUgo.gif",
-  "https://motionsites.ai/assets/hero-evr-ventures-preview-DZxeVFEX.gif",
-  "https://motionsites.ai/assets/hero-planet-orbit-preview-DWAP8Z1P.gif",
-  "https://motionsites.ai/assets/hero-new-era-preview-CocuDUm9.gif",
-  "https://motionsites.ai/assets/hero-wealth-preview-B70idl_u.gif",
-  "https://motionsites.ai/assets/hero-luminex-preview-CxOP7ce6.gif",
-  "https://motionsites.ai/assets/hero-celestia-preview-0yO3jXO8.gif",
+  "https://res.cloudinary.com/dbx1xoswm/video/upload/v1779191508/mp__xgyl4u.mp4",
+  "https://res.cloudinary.com/dbx1xoswm/video/upload/v1779245656/ts_vm8fv8.mp4",
+  "https://res.cloudinary.com/dbx1xoswm/video/upload/v1779246177/reactjs_online-video-cutter.com_ixy15o.mp4",
+  "https://res.cloudinary.com/dbx1xoswm/video/upload/v1779246541/html5_dmotyt.mp4",
+  "https://res.cloudinary.com/dbx1xoswm/video/upload/v1779270172/v%C3%B9ng_%C4%91%E1%BA%A5t_linh_h%E1%BB%93n_online-video-cutter.com_p6kazq.mp4",
+  "https://res.cloudinary.com/dbx1xoswm/video/upload/v1779363070/nodejsv2_r1bfy9.mp4",
+  "https://res.cloudinary.com/dbx1xoswm/video/upload/v1779363723/mongov2_lry0pm.mp4",
+  "https://res.cloudinary.com/dbx1xoswm/video/upload/v1779444187/tailwind_css_oh0som.mp4",
 ];
 
 const row1Items = images.slice(0, 11);
 const row2Items = images.slice(11);
 
-// Duplicate items to ensure smooth infinite scrolling.
-// We use 2 copies to allow for a 50% translation.
-const row1 = [...row1Items, ...row1Items];
-const row2 = [...row2Items, ...row2Items];
+// Duplicate items 3 times to ensure smooth infinite scrolling even on ultra-wide screens
+const row1 = [...row1Items, ...row1Items, ...row1Items];
+const row2 = [...row2Items, ...row2Items, ...row2Items];
 
-// Made responsive for mobile, tablet, and desktop
 const mediaClass =
-  "w-[260px] sm:w-[340px] md:w-[420px] h-[170px] sm:h-[220px] md:h-[270px] rounded-2xl object-cover shrink-0";
+  "w-[180px] sm:w-[340px] md:w-[420px] h-[120px] sm:h-[220px] md:h-[270px] rounded-2xl object-cover shrink-0";
 
 function MediaItem({ src, index, prefix }) {
   const isVideo =
@@ -63,38 +61,37 @@ function MediaItem({ src, index, prefix }) {
 
 export function MarqueeSection() {
   return (
-    <section className="pt-10 sm:pt-32 md:pt-40 pb-10 bg-[#0C0C0C] overflow-hidden flex flex-col gap-3 relative">
+    <section className="pt-24 sm:pt-32 md:pt-40 pb-10 bg-[#0C0C0C] overflow-hidden flex flex-col gap-3 relative">
       <style>{`
+        /* 
+          Row 1 has 11 items. Each item is 420px + 12px gap = 432px wide. 
+          Total width for 11 items = 4752px.
+        */
         @keyframes marquee-left {
           0% { transform: translateX(0); }
-          100% { transform: translateX(-50%); }
+          100% { transform: translateX(-4752px); }
         }
         
+        /* 
+          Row 2 has 10 items. Each item is 420px + 12px gap = 432px wide. 
+          Total width for 10 items = 4320px.
+        */
         @keyframes marquee-right {
-          0% { transform: translateX(-50%); }
+          0% { transform: translateX(-4320px); }
           100% { transform: translateX(0); }
         }
 
         .animate-marquee-left {
-          animation: marquee-left 110s linear infinite;
+          animation: marquee-left 100s linear infinite;
         }
 
         .animate-marquee-right {
-          animation: marquee-right 110s linear infinite;
+          animation: marquee-right 100s linear infinite;
         }
 
         .marquee-container:hover .animate-marquee-left,
         .marquee-container:hover .animate-marquee-right {
           animation-play-state: paused;
-        }
-
-        @media (max-width: 768px) {
-          .animate-marquee-left {
-            animation-duration: 110s;
-          }
-          .animate-marquee-right {
-            animation-duration: 110s;
-          }
         }
       `}</style>
 

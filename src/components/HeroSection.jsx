@@ -49,9 +49,11 @@ export function HeroSection() {
 
       {/* Bottom Bar */}
       <div
-        className="flex-1 flex flex-col sm:flex-row justify-center sm:justify-between items-center sm:items-end pb-0 sm:pb-8 md:pb-10 z-20 gap-6 sm:gap-0 px-6 sm:px-10 order-2 sm:order-none mt-6 sm:mt-0"
+        className="relative flex-1 flex flex-col sm:flex-row justify-center sm:justify-between items-center sm:items-end pb-0 sm:pb-8 md:pb-10 z-30 gap-6 sm:gap-0 px-6 sm:px-10 order-2 sm:order-none mt-6 sm:mt-0"
         style={{
           paddingBottom: "clamp(1rem, 3vw, 3rem)",
+          paddingLeft: "clamp(1rem, 3vw, 3rem)",
+          paddingRight: "clamp(1rem, 3vw, 3rem)",
         }}
       >
         <FadeIn
