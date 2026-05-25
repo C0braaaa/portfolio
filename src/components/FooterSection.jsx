@@ -184,7 +184,7 @@ export function FooterSection() {
               </svg>
             </a>
             <a
-              href="https://www.youtube.com/@cobrachannelvv"
+              href="https://www.youtube.com/@joyfulkidsworldcb"
               target="_blank"
               className="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center hover:bg-[#DE2A53] hover:border-[#DE2A53] text-white/70 hover:text-white transition-all"
             >

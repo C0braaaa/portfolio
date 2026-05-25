@@ -30,22 +30,22 @@ const projects = [
     },
     href: "https://cflix-movie.vercel.app/",
   },
-  {
-    num: "02",
-    cat: "Cá nhân",
-    name: "Nhận diện Thương hiệu Aura",
-    description:
-      "Aura Brand Identity là dự án thiết kế bộ nhận diện thương hiệu hoàn chỉnh. Bao gồm thiết kế logo, typography, bảng màu và các ứng dụng thực tế trên bao bì, danh thiếp và ấn phẩm truyền thông.",
-    technologies: ["Figma", "Adobe Illustrator", "Photoshop"],
-    images: {
-      col1_1:
-        "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260412_055654_911201c5-36d9-4bc6-bac7-331adfce159f.png&w=1280&q=85",
-      col1_2:
-        "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260412_055723_5ceda0b8-d9c2-4665-b2e3-83ba19ba76d1.png&w=1280&q=85",
-      col2: "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260412_055753_adc5dcbd-a8e6-49c0-b43a-9b030d835cea.png&w=1280&q=85",
-    },
-    href: "#",
-  },
+  // {
+  //   num: "02",
+  //   cat: "Cá nhân",
+  //   name: "Nhận diện Thương hiệu Aura",
+  //   description:
+  //     "Aura Brand Identity là dự án thiết kế bộ nhận diện thương hiệu hoàn chỉnh. Bao gồm thiết kế logo, typography, bảng màu và các ứng dụng thực tế trên bao bì, danh thiếp và ấn phẩm truyền thông.",
+  //   technologies: ["Figma", "Adobe Illustrator", "Photoshop"],
+  //   images: {
+  //     col1_1:
+  //       "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260412_055654_911201c5-36d9-4bc6-bac7-331adfce159f.png&w=1280&q=85",
+  //     col1_2:
+  //       "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260412_055723_5ceda0b8-d9c2-4665-b2e3-83ba19ba76d1.png&w=1280&q=85",
+  //     col2: "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260412_055753_adc5dcbd-a8e6-49c0-b43a-9b030d835cea.png&w=1280&q=85",
+  //   },
+  //   href: "#",
+  // },
 ];
 
 const Card = ({ project, index, progress, targetScale, onOpenModal }) => {
